@@ -37,6 +37,7 @@
 
 | Project | What it is | Links |
 |---|---|---|
+| **NetScan** | Local network device scanner for **Android & Windows** — detects devices on your Wi-Fi/LAN and shows IP, MAC, vendor, device name, latency, and open ports. Parallel ping sweep + ARP table, CSV export. No ads, no tracking, no internet. | [Repo](https://github.com/akmaltanaya/netscan) · [Releases](https://github.com/akmaltanaya/netscan/releases/latest) |
 | **Kalkulator Jawa** | Native Android app to calculate Javanese *hari* and *pasaran* from any Gregorian date, complete with the step-by-step calculation from *Inkasyaf al-Hisab*. Offline, lightweight (~67 KB). | [Repo](https://github.com/akmaltanaya/Kalkulator-jawa) · [APK](https://github.com/akmaltanaya/Kalkulator-jawa/releases/latest) · [Web version](https://caripasaranbytnynbl.netlify.app/) |
 | **Media Baca Santri** | Web platform for articles and reading, built and maintained by me. | [mediabacasantri.my.id](https://mediabacasantri.my.id) |
 
